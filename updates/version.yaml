@@ -2,3 +2,6 @@
 1.0.2: 
     - "Create Demonstrations Table"
     - create_demonstrations_table.php
+1.0.3:
+    - "Add country relation to demonstrations"
+    - update_demonstration_table.php

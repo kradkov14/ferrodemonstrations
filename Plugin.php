@@ -9,6 +9,11 @@ use System\Classes\PluginBase;
 class Plugin extends PluginBase
 {
     /**
+     * Dependencies
+     */
+    public $require = ['RainLab.Location'];
+    
+    /**
      * Returns information about this plugin.
      *
      * @return array
@@ -19,7 +24,7 @@ class Plugin extends PluginBase
             'name'        => 'Ferro Demonstrations',
             'description' => 'No description provided yet...',
             'author'      => 'Pensoft',
-            'icon'        => 'icon-leaf'
+            'icon'        => 'icon-map'
         ];
     }
 
@@ -64,8 +69,6 @@ class Plugin extends PluginBase
      */
     public function registerPermissions()
     {
-        return []; // Remove this line to activate
-
         return [
             'pensoft.ferrodemonstrations.some_permission' => [
                 'tab' => 'FerroDemonstrations',
@@ -81,13 +84,12 @@ class Plugin extends PluginBase
      */
     public function registerNavigation()
     {
-        // return []; // Remove this line to activate
 
         return [
             'ferrodemonstrations' => [
                 'label'       => 'Ferro Demonstrations',
                 'url'         => Backend::url('pensoft/ferrodemonstrations/demonstrations'),
-                'icon'        => 'icon-leaf',
+                'icon'        => 'icon-map',
                 'permissions' => ['pensoft.ferrodemonstrations.*'],
                 'order'       => 500,
             ],

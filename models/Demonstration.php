@@ -24,7 +24,7 @@ class Demonstration extends Model
     /**
      * @var array fillable attributes are mass assignable
      */
-    protected $fillable = ['name', 'content', 'slug', 'sort_order'];
+    protected $fillable = ['name', 'content', 'slug', 'sort_order', 'country_id'];
 
     /**
      * @var array sluggable attribute configuration
@@ -76,15 +76,17 @@ class Demonstration extends Model
     /**
      * @var array hasOne and other relations
      */
-    public $hasOne = [
-        'cover' => 'System\Models\File',
-    ];
+    public $hasOne = [];
     public $hasMany = [];
-    public $belongsTo = [];
+    public $belongsTo = [
+        'country' => [\RainLab\Location\Models\Country::class]
+    ];
     public $belongsToMany = [];
     public $morphTo = [];
     public $morphOne = [];
     public $morphMany = [];
-    public $attachOne = [];
+    public $attachOne = [
+        'cover' => 'System\Models\File',
+    ];
     public $attachMany = [];
 }

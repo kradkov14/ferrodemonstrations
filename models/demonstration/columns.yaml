@@ -9,6 +9,12 @@ columns:
     slug:
         label: Slug
         searchable: true
+    country[name]:
+        label: Country
+        sortable: true
+    country[code]:
+        label: Code
+        sortable: true
     sort_order:
         label: Order
         sortable: true

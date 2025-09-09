@@ -19,3 +19,14 @@ fields:
         type: richeditor
         size: large
         span: full
+    country:
+        label: Country
+        type: relation
+        nameFrom: name
+        emptyOption: Select country
+        span: left
+    cover:
+        label: Cover Image
+        type: fileupload
+        mode: image
+        span: right
