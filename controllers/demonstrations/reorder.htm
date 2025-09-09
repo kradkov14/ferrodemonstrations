@@ -1,0 +1,18 @@
+<?php Block::put('breadcrumb') ?>
+    <ul>
+        <li><a href="<?= Backend::url('pensoft/ferrodemonstrations/demonstrations') ?>">Demonstrations</a></li>
+        <li><?= e(trans('backend::lang.reorder.default_title')) ?></li>
+    </ul>
+<?php Block::endPut() ?>
+
+<div class="layout-row">
+    <?= $this->reorderRender() ?>
+    <p style="margin-top: 1rem;">
+        <a href="<?= Backend::url('pensoft/ferrodemonstrations/demonstrations') ?>" class="btn btn-default">
+            <?= e(trans('backend::lang.form.return_to_list')) ?>
+        </a>
+    </p>
+    
+</div>
+
+

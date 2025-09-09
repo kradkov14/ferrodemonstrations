@@ -1,0 +1,10 @@
+name: Demonstrations
+form: $/pensoft/ferrodemonstrations/models/demonstration/fields.yaml
+modelClass: Pensoft\FerroDemonstrations\Models\Demonstration
+defaultRedirect: pensoft/ferrodemonstrations/demonstrations
+create:
+    redirect: 'pensoft/ferrodemonstrations/demonstrations/update/:id'
+    redirectClose: pensoft/ferrodemonstrations/demonstrations
+update:
+    redirect: pensoft/ferrodemonstrations/demonstrations
+    redirectClose: pensoft/ferrodemonstrations/demonstrations

@@ -1,0 +1,5 @@
+title: Demonstrations
+modelClass: Pensoft\FerroDemonstrations\Models\Demonstration
+nameFrom: name
+displayMode: list
+
